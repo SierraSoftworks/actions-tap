@@ -49,7 +49,7 @@
     "eslint-config-prettier": "^10.2.0",
     "jest": "^30.5.2",
     "prettier": "^3.10.2",
-    "rollup": "^4.70.2",
+    "rollup": "^4.71.0",
     "rollup-plugin-esbuild": "^6.2.1",
     "typescript": "^7.0.2"
   },
